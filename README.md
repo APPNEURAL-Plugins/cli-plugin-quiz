@@ -1,4 +1,4 @@
-# @appneural/plugin-quiz
+# @appneural/cli-plugin-quiz
 
 plugin-quiz plugin for APPNEURAL CLI
 

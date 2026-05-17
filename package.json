@@ -1,5 +1,5 @@
 {
-  "name": "@appneural/plugin-quiz",
+  "name": "@appneural/cli-plugin-quiz",
   "version": "0.0.1",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -20,10 +20,17 @@
     "access": "public"
   },
   "description": "plugin-quiz plugin for APPNEURAL CLI",
-  "keywords": ["appneural", "plugin", "plugin-quiz"],
+  "keywords": [
+    "appneural",
+    "plugin",
+    "cli-plugin-quiz"
+  ],
   "author": "APPNEURAL",
   "license": "MIT",
-  "files": ["dist", "README.md"],
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "devDependencies": {
     "@types/node": "^24.10.1",
     "typescript": "^5.6.3"
